@@ -15023,7 +15023,7 @@ let qrState = { kind: 'idle' },
       if (!canvas.hidden && canvas.toBlob) {
         const blob = await new Promise(res => canvas.toBlob(res, 'image/png'));
         if (blob) {
-          const file = new File([blob], 'QR_DapAn_NTMIX.png', { type: 'image/png' });
+          const file = new File([blob], 'QR_DapAn_NTMark.png', { type: 'image/png' });
           if (navigator.canShare && navigator.canShare({ files: [file] })) {
             await navigator.share({
               files: [file],
@@ -15034,7 +15034,7 @@ let qrState = { kind: 'idle' },
           // Dự phòng tải ảnh QR về máy nếu trình duyệt không hỗ trợ Web Share file
           const a = document.createElement('a');
           a.href = URL.createObjectURL(blob);
-          a.download = 'QR_DapAn_NTMIX.png';
+          a.download = 'QR_DapAn_NTMark.png';
           document.body.appendChild(a);
           a.click();
           setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 1500);
