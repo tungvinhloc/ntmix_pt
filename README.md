@@ -71,6 +71,10 @@ ntmix_pt/
 
 ## 🚀 Hướng dẫn sử dụng nhanh
 <img width="962" height="838" alt="image" src="https://github.com/user-attachments/assets/022c82d5-bb68-4d64-bbf3-6d0a48b06699" />
+<img width="1457" height="852" alt="image" src="https://github.com/user-attachments/assets/93f84167-0751-4d9e-b1fb-42d28ae42419" />
+<img width="970" height="847" alt="image" src="https://github.com/user-attachments/assets/dafcb84b-56d0-4a75-92cd-d97221d22c81" />
+<img width="1273" height="879" alt="image" src="https://github.com/user-attachments/assets/a6dc7235-bde6-4678-8620-e42cda473171" />
+<img width="1273" height="879" alt="image" src="https://github.com/user-attachments/assets/8b8993f9-7e87-4fc4-9a01-896452121d1b" />
 
 1. **In phiếu trắc nghiệm:** Vào mục **Tải giấy thi**, chọn mẫu phiếu phù hợp và tải tệp PDF gốc. In trên khổ giấy **A4** với tỷ lệ **100%** (không chọn *Fit to page / Vừa trang*).
 2. **Tạo lớp & Bài chấm:** Vào mục **Lớp học** (hoặc **Cấu hình lần chấm**), bấm nút **`+`** để tạo lớp, nạp danh sách SBD học sinh từ Excel và thiết lập cấu trúc đề/thang điểm.
