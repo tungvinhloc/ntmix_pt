@@ -71,7 +71,7 @@ ntmix_pt/
 
 ## 🚀 Hướng dẫn sử dụng nhanh
 <img width="962" height="838" alt="image" src="https://github.com/user-attachments/assets/022c82d5-bb68-4d64-bbf3-6d0a48b06699" />
-<img width="962" height="838" alt="image" src="https://github.com/user-attachments/assets/222afc35-3da6-4537-be41-4d2a33929ad1" />
+<img width="966" height="846" alt="image" src="https://github.com/user-attachments/assets/07633966-5344-4ba2-bb00-f34e1a4b7535" />
 <img width="961" height="847" alt="image" src="https://github.com/user-attachments/assets/f49fd84e-2d56-4d1a-8310-0cc1214d2f03" />
 <img width="966" height="846" alt="image" src="https://github.com/user-attachments/assets/49143f05-e659-43c1-8f04-2230772c5744" />
 <img width="966" height="846" alt="image" src="https://github.com/user-attachments/assets/d1c13de0-21b2-443d-a7a0-0f4317d7a4c6" />
