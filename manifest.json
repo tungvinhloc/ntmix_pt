@@ -1,20 +1,31 @@
 {
-  "name": "NTMIX Pro",
-  "short_name": "NTMIX Pro",
-  "start_url": "https://tungvinhloc.github.io/ntmix/index.html",
+  "name": "NTMark Pro",
+  "short_name": "NTMark Pro",
+  "description": "Chấm trắc nghiệm OMR trên điện thoại, cấu trúc 3 phần Bộ GD&ĐT",
+  "lang": "vi",
+  "start_url": "./index.html",
+  "scope": "./",
   "display": "standalone",
   "background_color": "#121212",
   "theme_color": "#121212",
   "icons": [
     {
-      "src": "https://tungvinhloc.github.io/ntmix/assets/logo-ntmix.png",
+      "src": "logo-ntmark.png",
       "sizes": "192x192",
-      "type": "image/png"
+      "type": "image/png",
+      "purpose": "any"
     },
     {
-      "src": "https://tungvinhloc.github.io/ntmix/assets/logo-ntmix.png",
+      "src": "logo-ntmark.png",
       "sizes": "512x512",
-      "type": "image/png"
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "logo-ntmark.ico",
+      "sizes": "64x64",
+      "type": "image/x-icon",
+      "purpose": "any"
     }
   ]
 }
